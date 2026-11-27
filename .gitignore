@@ -1,0 +1,26 @@
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Next.js build files
+.next/
+**/.next/
+out/
+**/out/
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.production.local
+
+# Build
+build/
+dist/
+
+# Vercel
+.vercel/
+
+# Logs
+npm-debug.log*
